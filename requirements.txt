@@ -2,3 +2,4 @@ opencv-python
 numpy
 shapely
 ultralytics
+"Login feature added"
